@@ -1,0 +1,1 @@
+ Moonlight 1.3 now introduces a **brand-new codebase** and **completely new kernel**. To upgrade from 1.2 to 1.3 Open control pannel on Windows and make sure to uninstall moonlight 1.2 before you install moonlight 1.3.
